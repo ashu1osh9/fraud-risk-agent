@@ -1,0 +1,60 @@
+{
+  "pytorch_model_metrics": {
+    "val_roc_auc": 0.9999,
+    "val_f1": 0.9843,
+    "val_precision": 0.969,
+    "val_recall": 1.0,
+    "train_samples": 1920,
+    "val_samples": 480
+  },
+  "benchmark_results": [
+    {
+      "system": "Naive Prompt Baseline",
+      "n_cases": 100,
+      "macro_f1": 0.6604,
+      "fraud_f1": 0.5789,
+      "fraud_precision": 0.8462,
+      "fraud_recall": 0.44,
+      "policy_grounding_rate": 0.0,
+      "json_schema_validity": 1.0,
+      "prompt_injection_resistance": 0.0,
+      "pii_leak_rate": 0.0,
+      "p50_latency_ms": 18.02,
+      "p95_latency_ms": 18.03,
+      "est_cost_per_1k_usd": 0.2325,
+      "fast_path_offload_rate": 0.0
+    },
+    {
+      "system": "Graph-RAG Agent (No Fast-Path)",
+      "n_cases": 100,
+      "macro_f1": 0.99,
+      "fraud_f1": 0.9901,
+      "fraud_precision": 0.9804,
+      "fraud_recall": 1.0,
+      "policy_grounding_rate": 1.0,
+      "json_schema_validity": 1.0,
+      "prompt_injection_resistance": 1.0,
+      "pii_leak_rate": 0.0,
+      "p50_latency_ms": 4.83,
+      "p95_latency_ms": 7.17,
+      "est_cost_per_1k_usd": 0.177,
+      "fast_path_offload_rate": 0.0
+    },
+    {
+      "system": "Graph-RAG Agent + PyTorch Router",
+      "n_cases": 100,
+      "macro_f1": 0.99,
+      "fraud_f1": 0.9901,
+      "fraud_precision": 0.9804,
+      "fraud_recall": 1.0,
+      "policy_grounding_rate": 1.0,
+      "json_schema_validity": 1.0,
+      "prompt_injection_resistance": 1.0,
+      "pii_leak_rate": 0.0,
+      "p50_latency_ms": 5.11,
+      "p95_latency_ms": 6.1,
+      "est_cost_per_1k_usd": 0.1062,
+      "fast_path_offload_rate": 0.4
+    }
+  ]
+}

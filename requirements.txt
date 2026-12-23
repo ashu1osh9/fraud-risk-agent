@@ -1,0 +1,12 @@
+numpy>=1.26.0
+pandas>=2.0.0
+networkx>=3.2
+scikit-learn>=1.4.0
+torch>=2.2.0
+pydantic>=2.6.0
+fastapi>=0.111.0
+uvicorn>=0.30.0
+langgraph>=0.2.0
+google-genai>=0.8.0
+sentence-transformers>=3.0.0
+pytest>=8.0.0
